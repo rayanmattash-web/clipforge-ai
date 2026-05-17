@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "telegram": {
+      "version": "1.0.1",
+      "installedAt": 1778921024838
+    },
+    "boring-tiktok-publisher": {
+      "version": "1.0.1",
+      "installedAt": 1778921253225
+    }
+  }
+}
